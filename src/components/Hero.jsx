@@ -2,7 +2,7 @@ import React from 'react'
 
 const Hero = () => {
   return (
-    <div className='w-full py-40'>
+    <div className='w-full pt-40 pb-15'>
         <div className='container mx-auto px-6'>
             <div className='flex items-center mx-auto gap-4 border border-primary/60 rounded-full pl-2 py-2 w-full text-xs md:text-base md:w-[25%] mb-12'>
                 <div className='flex items-center -space-x-3'>
@@ -30,5 +30,4 @@ const Hero = () => {
     </div>
   )
 }
-
 export default Hero
