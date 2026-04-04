@@ -2,6 +2,7 @@ import React from 'react'
 import Hero from '../components/Hero'
 import Company from '../components/Company'
 import Services from '../components/Services'
+import Work from '../components/Work'
 
 const Home = () => {
   return (
@@ -9,6 +10,7 @@ const Home = () => {
       <Hero/>
       <Company/>
       <Services/>
+      <Work/>
     </div>
   )
 }
